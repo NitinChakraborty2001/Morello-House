@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Morello House — Chocolate &amp; Kirsch!</title>
+    <link rel="icon" type="image/png" href="Assets/Favicon.png" />
+    <link rel="preconnect" href="https://unpkg.com" crossorigin />
+    <link
+      rel="preload"
+      as="image"
+      href="Assets/Image/Morello-House-Hero-Image.webp"
+      fetchpriority="high"
+    />
+    <link rel="stylesheet" href="Assets/CSS/Style.css" />
+  </head>
+
+  <body>
+    <div id="spacer" aria-hidden="true"></div>
+
+    <div id="bgs" aria-hidden="true">
+      <div class="bg bg1"></div>
+      <div class="bg bg2"></div>
+      <div class="bg bg3"></div>
+      <div class="bg bg4"></div>
+    </div>
+
+    <div id="shadow" aria-hidden="true"></div>
+
+    <canvas id="gl" aria-hidden="true"></canvas>
+
+    <div id="texts">
+      <!-- Section 1 -->
+      <section class="panel" id="t1">
+        <h1 class="reveal" style="--d: 120ms">BREAK<br />THE<br />ORDINARY!</h1>
+        <div class="copy reveal" style="--d: 190ms">
+          <p>
+            A hollow chocolate shell,<br />crafted to be broken.<br />Pure
+            chocolate. Endless possibility.
+          </p>
+          <a href="#" class="btn" id="shop-now-btn">SHOP NOW</a>
+        </div>
+        <button
+          type="button"
+          class="chev reveal"
+          style="--d: 260ms"
+          aria-label="Next section"
+        >
+          <svg viewBox="0 0 16 34">
+            <path
+              d="M2 2l12 15L2 32"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </button>
+        <div class="dash reveal" style="--d: 330ms" aria-hidden="true">
+          <span class="on"></span><span></span><span></span><span></span
+          ><span></span>
+        </div>
+        <button
+          type="button"
+          class="chat dark reveal"
+          style="--d: 400ms"
+          aria-label="Chat"
+        >
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M12 3.5c-5 0-9 3.3-9 7.5 0 2.3 1.2 4.3 3.1 5.7L5.4 20.5l4.3-2.3c.7.2 1.5.3 2.3.3 5 0 9-3.4 9-7.5S17 3.5 12 3.5z"
+              fill="currentColor"
+            />
+            <circle cx="8" cy="11" r="1.2" fill="#2A0F0D" />
+            <circle cx="12" cy="11" r="1.2" fill="#2A0F0D" />
+            <circle cx="16" cy="11" r="1.2" fill="#2A0F0D" />
+          </svg>
+        </button>
+      </section>
+
+      <!-- Section 2 -->
+      <section class="panel" id="t2">
+        <h1>RED AT<br />HEART.</h1>
+        <div class="copy">
+          <p>
+            The same hollow shell, filled<br />with our signature kirsch
+            cherry.<br />Bold flavour. Real ingredients.
+          </p>
+          <a href="#" class="btn">READ MORE</a>
+        </div>
+        <button type="button" class="chev" aria-label="Next section">
+          <svg viewBox="0 0 16 34">
+            <path
+              d="M2 2l12 15L2 32"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </button>
+        <div class="dash" aria-hidden="true">
+          <span></span><span class="on"></span><span></span><span></span
+          ><span></span>
+        </div>
+        <button type="button" class="chat light" aria-label="Chat">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M12 3.5c-5 0-9 3.3-9 7.5 0 2.3 1.2 4.3 3.1 5.7L5.4 20.5l4.3-2.3c.7.2 1.5.3 2.3.3 5 0 9-3.4 9-7.5S17 3.5 12 3.5z"
+              fill="currentColor"
+            />
+          </svg>
+        </button>
+      </section>
+
+      <!-- Section 3 -->
+      <section class="panel" id="t3">
+        <h1>CURLS<br />WITHIN.</h1>
+        <div class="copy">
+          <p>
+            Every cherry tucked under<br />curls of dark chocolate.<br />Texture
+            meets temptation.
+          </p>
+          <a href="#" class="btn filled">READ MORE</a>
+        </div>
+        <button type="button" class="chev" aria-label="Next section">
+          <svg viewBox="0 0 16 34">
+            <path
+              d="M2 2l12 15L2 32"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </button>
+        <div class="dash" aria-hidden="true">
+          <span></span><span></span><span class="on"></span><span></span
+          ><span></span>
+        </div>
+        <button type="button" class="chat red" aria-label="Chat">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M12 3.5c-5 0-9 3.3-9 7.5 0 2.3 1.2 4.3 3.1 5.7L5.4 20.5l4.3-2.3c.7.2 1.5.3 2.3.3 5 0 9-3.4 9-7.5S17 3.5 12 3.5z"
+              fill="currentColor"
+            />
+          </svg>
+        </button>
+      </section>
+
+      <!-- Sections 4 & 5 -->
+      <section class="panel" id="t4" style="visibility: hidden">
+        <div class="grp" id="g4">
+          <h1>SEALED IN<br />CHOCOLATE.</h1>
+          <div class="copy">
+            <p>
+              A lid of pure chocolate<br />closes over every layer.<br />Nothing
+              escapes until you break it.
+            </p>
+            <a href="#" class="btn">READ MORE</a>
+          </div>
+          <div class="dash" aria-hidden="true">
+            <span></span><span></span><span></span><span class="on"></span
+            ><span></span>
+          </div>
+        </div>
+        <div class="grp" id="g5" style="visibility: hidden; opacity: 0">
+          <h1 id="h5a">MADE TO<br />CRACK.</h1>
+          <h1 id="h5b" style="opacity: 0">CHERRY<br />INSIDE.</h1>
+          <div class="copy">
+            <p>
+              Real cherry and kirsch,<br />wrapped in pure chocolate.<br />A
+              little indulgence goes a long way.
+            </p>
+            <a href="#" class="btn">READ MORE</a>
+          </div>
+          <div class="dash" aria-hidden="true">
+            <span></span><span></span><span></span><span></span
+            ><span class="on"></span>
+          </div>
+        </div>
+        <button type="button" class="chev" aria-label="Next section">
+          <svg viewBox="0 0 16 34">
+            <path
+              d="M2 2l12 15L2 32"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+        </button>
+        <button type="button" class="chat light" aria-label="Chat">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M12 3.5c-5 0-9 3.3-9 7.5 0 2.3 1.2 4.3 3.1 5.7L5.4 20.5l4.3-2.3c.7.2 1.5.3 2.3.3 5 0 9-3.4 9-7.5S17 3.5 12 3.5z"
+              fill="currentColor"
+            />
+          </svg>
+        </button>
+      </section>
+    </div>
+
+    <nav id="nav">
+      <button
+        type="button"
+        class="burger"
+        id="btn-burger"
+        aria-label="Menu"
+        aria-expanded="false"
+        aria-controls="menu-drawer"
+      >
+        <svg viewBox="0 0 18 21">
+          <path
+            d="M0 4.5h18M0 10.5h18M0 16.5h18"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+          />
+        </svg>
+      </button>
+      <div class="nav-l">
+        <a href="/">Shop</a>
+        <a href="/">Cellar</a>
+        <a href="/">Inside</a>
+        <a href="/">Story</a>
+      </div>
+      <a href="/" class="logo">
+        <span class="logo-main">MORELLO HOUSE</span>
+        <span class="logo-sub">CHOCOLATE &amp; KIRSCH</span>
+      </a>
+      <div class="nav-r">
+        <a href="/">Home</a>
+        <a href="/">Gifts</a>
+        <a href="/">Visit</a>
+      </div>
+      <div class="nav-icons">
+        <a
+          href="#"
+          id="btn-search"
+          aria-label="Search"
+          aria-expanded="false"
+          aria-controls="search-drawer"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <circle cx="10.5" cy="10.5" r="6.5" />
+            <line x1="15.1" y1="15.1" x2="21" y2="21" />
+          </svg>
+        </a>
+        <a
+          href="#"
+          id="btn-bag"
+          aria-label="Shopping bag"
+          aria-expanded="false"
+          aria-controls="cart-drawer"
+        >
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M5 8h14l-1 13H6z" />
+            <path d="M9 8V6a3 3 0 016 0v2" />
+          </svg>
+          <span class="bag-badge" id="bag-badge" aria-live="polite">0</span>
+        </a>
+      </div>
+      <div class="rule rule-l"></div>
+      <div class="rule rule-r"></div>
+    </nav>
+
+    <div class="ov-backdrop" id="ov-backdrop" aria-hidden="true"></div>
+
+    <!-- Search Overlay -->
+    <aside
+      class="drawer"
+      id="search-drawer"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="search-title"
+      aria-hidden="true"
+    >
+      <div class="dr-head">
+        <h2 class="dr-title" id="search-title">Search Morello House</h2>
+        <button
+          type="button"
+          class="dr-close"
+          data-close-overlay
+          aria-label="Close search"
+        >
+          &times;
+        </button>
+      </div>
+      <div class="dr-body">
+        <div class="sr-inner">
+          <div class="sr-bar">
+            <input
+              type="search"
+              id="search-input"
+              placeholder="Search chocolates, kirsch, gifts, or chapters…"
+              autocomplete="off"
+              aria-label="Search catalog"
+            />
+            <button type="button" class="sr-clear" id="search-clear">
+              Clear
+            </button>
+          </div>
+          <div class="sr-list" id="search-results"></div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Cart / Shopping Bag Drawer -->
+    <aside
+      class="drawer"
+      id="cart-drawer"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="cart-title"
+      aria-hidden="true"
+    >
+      <div class="dr-head">
+        <h2 class="dr-title" id="cart-title">Your Bag</h2>
+        <button
+          type="button"
+          class="dr-close"
+          data-close-overlay
+          aria-label="Close bag"
+        >
+          &times;
+        </button>
+      </div>
+      <div class="dr-body" id="cart-body"></div>
+      <div class="dr-foot" id="cart-foot"></div>
+    </aside>
+
+    <!-- Mobile Hamburger Menu Drawer -->
+    <aside
+      class="drawer"
+      id="menu-drawer"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="menu-title"
+      aria-hidden="true"
+    >
+      <div class="dr-head">
+        <h2 class="dr-title" id="menu-title">Morello House</h2>
+        <button
+          type="button"
+          class="dr-close"
+          data-close-overlay
+          aria-label="Close menu"
+        >
+          &times;
+        </button>
+      </div>
+      <div class="dr-body">
+        <div class="mn-sec-label">Navigation</div>
+        <div class="mn-links">
+          <a href="/">Shop</a>
+          <a href="/">Cellar</a>
+          <a href="/">Inside</a>
+          <a href="/">Story</a>
+          <a href="/">Home</a>
+          <a href="/">Gifts</a>
+          <a href="/">Visit</a>
+        </div>
+        <div class="mn-sec-label">Chapters</div>
+        <div class="mn-links mn-chaps">
+          <button type="button" data-jump="1">
+            01 &mdash; Break the Ordinary
+          </button>
+          <button type="button" data-jump="2">02 &mdash; Red at Heart</button>
+          <button type="button" data-jump="3">03 &mdash; Curls Within</button>
+          <button type="button" data-jump="4">
+            04 &mdash; Sealed in Chocolate
+          </button>
+          <button type="button" data-jump="5">05 &mdash; Cherry Inside</button>
+        </div>
+        <div class="mn-actions">
+          <button type="button" id="mn-open-search">Search</button>
+          <button type="button" class="primary" id="mn-open-cart">
+            Bag (<span id="mn-bag-count">0</span>)
+          </button>
+        </div>
+      </div>
+    </aside>
+
+    <script src="https://unpkg.com/lenis@1.1.13/dist/lenis.min.js"></script>
+    <script src="Assets/JavaScript/Script.js"></script>
+  </body>
+</html>
